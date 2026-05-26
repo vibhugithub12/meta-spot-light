@@ -247,7 +247,7 @@ nav.scrolled{
 }
 nav.scrolled .nav-inner{padding:14px 0;}
 .nav-logo{display:flex;align-items:center;}
-.nav-logo img{height:30px;transition:opacity .2s;}
+.nav-logo img{height:50px;transition:opacity .2s;}
 .nav-logo:hover img{opacity:.8;}
 .nav-links{display:flex;align-items:center;gap:34px;list-style:none;}
 .nav-links a{
